@@ -1,9 +1,8 @@
-# StyleMuse — Full Stack Setup Guide
+# StyleMuse — Backend Setup Guide
 
 ## Architecture
 
 ```
-stylemuse/           ← Flutter app (frontend)
 stylemuse_backend/   ← Node.js + Express + MongoDB (backend)
 ```
 
